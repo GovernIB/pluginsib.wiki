@@ -8,5 +8,5 @@ Podeu trobar informació sobre PluginsIB a:
 
 
 <center>
-[Logo](https://raw.githubusercontent.com/GovernIB/pluginsib/binaris/pluginsib.png)
+![Logo](https://raw.githubusercontent.com/GovernIB/pluginsib/binaris/pluginsib.png)
 </center>
